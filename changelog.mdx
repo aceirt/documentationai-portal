@@ -1,0 +1,130 @@
+---
+title: Changelog
+description: Track the latest updates, releases, and improvements to HolistIQ and its associated apps.
+---
+
+## Recent Updates
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Introduced community portal enhancements for Bible Study Community at `https://portal.drtracie.com/communities/groups/heartfelt-connections`.
+- Added booking integration for Tea with Me sessions via `https://drtracie.com/tea`.
+- Rolled out initial mobile app support for Logical Intelligence module.
+
+## Improvements
+
+- Optimized performance for HolistIQ™ dashboard loading times by `>30%`.
+- Enhanced partner portal at `https://partner.aceirtintelligence.com` with better navigation.
+
+## Bug Fixes
+
+- Fixed login issues in the portal at `https://portal.drtracie.com/`.
+- Resolved mobile responsiveness problems in community sections.
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Launched preliminary Spiritual Intelligence module preview, relaunching Winter 2025-2026 at `https://faith.drtracie.com`.
+- Added Emotional Intelligence module placeholder with upcoming relaunch announcements.
+
+## Bug Fixes
+
+- Corrected authentication flows for ACEIRT Fusion community builder at `https://aceirtfusion.com/`.
+- Patched webhook notifications for partner integrations.
+
+## Improvements
+
+- Updated UI components to align with brand color `#3B82F6`.
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## Initial Release
+
+- Core HolistIQ™ platform with Logical Intelligence at `https://aceirtintelligence.com`.
+- Portal login and community features at `https://portal.drtracie.com/`.
+- Booking system integration for calls via `https://app.aceirtintelligence.com/booking`.
+
+## Breaking Changes
+
+- Migrated to new API endpoints; update your integrations accordingly.
+
+</Update>
+
+## Upcoming Releases
+
+<Columns cols={2}>
+  <Card title="Spiritual Intelligence Relaunch" icon="heart" href="https://faith.drtracie.com">
+    Full relaunch Winter 2025-2026 with advanced alignment tools for mind, heart, and soul.
+  </Card>
+  <Card title="Mobile App v2" icon="smartphone" href="/mobile">
+    Cross-platform app with offline support for all intelligence modules.
+  </Card>
+  <Card title="Emotional Intelligence" icon="activity" href="https://drtracie.com">
+    Comprehensive emotional tools, coming Winter 2025-2026.
+  </Card>
+  <Card title="Community Builder" icon="users" href="https://aceirtfusion.com/">
+    Enhanced tools to create your own communities and courses.
+  </Card>
+</Columns>
+
+## How to Upgrade
+
+<Steps>
+  <Step title="Check Current Version" icon="check-circle">
+
+    Visit your dashboard at `https://portal.drtracie.com/` and navigate to Settings > About.
+
+  </Step>
+  <Step title="Download Update" icon="download">
+
+````bash
+# For web apps, clear cache and reload
+# No download needed - updates auto-deploy
+```
+````
+
+    Force refresh with `Ctrl+Shift+R` or `Cmd+Shift+R`.
+
+  </Step>
+  <Step title="Verify Modules" icon="shield">
+
+    Test Spiritual, Emotional, and Logical Intelligence modules.
+
+    <CodeGroup tabs="Logical,Spiritual">
+````javascript
+// Logical Intelligence check
+import { checkHolistIQ } from '@holistiq/logical';
+const status = await checkHolistIQ('YOUR_API_KEY');
+console.log(status);
+```
+````
+````javascript
+// Spiritual Intelligence preview
+import { alignSoul } from '@holistiq/spiritual';
+const alignment = alignSoul({ mind: true, heart: true });
+```
+````
+    </CodeGroup>
+
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Subscribe to updates via the portal newsletter at `https://drtracie.com/home-9022` to stay informed on relaunches and new features. Align your mind, heart, and soul with Dr. Tracie HolistIQ™.
+</Callout>
+
+<Tabs>
+  <Tab title="Portal Changes" icon="log-in">
+    Recent portal updates focus on community access and login stability.
+  </Tab>
+  <Tab title="Booking System" icon="calendar">
+    New scheduling features for Tea with Me and consultations.
+  </Tab>
+</Tabs>
